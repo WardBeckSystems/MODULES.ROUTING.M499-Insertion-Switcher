@@ -16,6 +16,8 @@ Ward-Beck Systems M499, 1990|23. Wiki page: [M499 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [4 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 <!-- /module data -->
 
 ## Photos
