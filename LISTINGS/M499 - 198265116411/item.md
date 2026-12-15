@@ -210,11 +210,11 @@ Original Ward-Beck modules don’t show up often—especially loose like this.
 
 Check my other listings for more radio station equipment and vintage audio gear.
 
-![M499 - Insertion Switcher - 198265116411 - 01.jpg](<M499 - Insertion Switcher - 198265116411 - 01.jpg>)
-![M499 - Insertion Switcher - 198265116411 - 02.jpg](<M499 - Insertion Switcher - 198265116411 - 02.jpg>)
-![M499 - Insertion Switcher - 198265116411 - 03.jpg](<M499 - Insertion Switcher - 198265116411 - 03.jpg>)
-![M499 - Insertion Switcher - 198265116411 - 04.jpg](<M499 - Insertion Switcher - 198265116411 - 04.jpg>)
-![M499 - Insertion Switcher - 198265116411 - 05.jpg](<M499 - Insertion Switcher - 198265116411 - 05.jpg>)
-![M499 - Insertion Switcher - 198265116411 - 06.jpg](<M499 - Insertion Switcher - 198265116411 - 06.jpg>)
-![M499 - Insertion Switcher - 198265116411 - 07.jpg](<M499 - Insertion Switcher - 198265116411 - 07.jpg>)
-![M499 - Insertion Switcher - 198265116411 - 08.jpg](<M499 - Insertion Switcher - 198265116411 - 08.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 01.jpg](<198265116411 - 01.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 02.jpg](<198265116411 - 02.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 03.jpg](<198265116411 - 03.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 04.jpg](<198265116411 - 04.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 05.jpg](<198265116411 - 05.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 06.jpg](<198265116411 - 06.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 07.jpg](<198265116411 - 07.jpg>)
+![M499 - Insertion Switcher - 198265116411 - 08.jpg](<198265116411 - 08.jpg>)

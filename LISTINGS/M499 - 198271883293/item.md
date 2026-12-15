@@ -171,8 +171,8 @@ From LaDon’s Vintage
 
 Where old gear still remembers the sound of going live.
 
-![M499 - Insertion Switcher - 198271883293 - 01.jpg](<M499 - Insertion Switcher - 198271883293 - 01.jpg>)
-![M499 - Insertion Switcher - 198271883293 - 02.jpg](<M499 - Insertion Switcher - 198271883293 - 02.jpg>)
-![M499 - Insertion Switcher - 198271883293 - 03.jpg](<M499 - Insertion Switcher - 198271883293 - 03.jpg>)
-![M499 - Insertion Switcher - 198271883293 - 04.jpg](<M499 - Insertion Switcher - 198271883293 - 04.jpg>)
-![M499 - Insertion Switcher - 198271883293 - 05.jpg](<M499 - Insertion Switcher - 198271883293 - 05.jpg>)
+![M499 - Insertion Switcher - 198271883293 - 01.jpg](<198271883293 - 01.jpg>)
+![M499 - Insertion Switcher - 198271883293 - 02.jpg](<198271883293 - 02.jpg>)
+![M499 - Insertion Switcher - 198271883293 - 03.jpg](<198271883293 - 03.jpg>)
+![M499 - Insertion Switcher - 198271883293 - 04.jpg](<198271883293 - 04.jpg>)
+![M499 - Insertion Switcher - 198271883293 - 05.jpg](<198271883293 - 05.jpg>)
