@@ -18,6 +18,8 @@ Ward-Beck Systems M499, 1990|23. Wiki page: [M499 on WBSps.ca](https://wardbecks
 
 **For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
